@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EMBER — The Last Forest</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="#home" class="logo">EMBER<span>.</span></a>
+
+        <nav>
+            <a href="#story">Story</a>
+            <a href="#timeline">Timeline</a>
+            <a href="#map">Map</a>
+            <a href="#aftermath">Aftermath</a>
+        </nav>
+
+        <div class="progress-track">
+            <div id="progress-bar"></div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- SCENE 01: HERO -->
+
+        <section class="hero" id="home">
+
+            <img
+                class="hero-image"
+                src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=85"
+                alt="A vast and quiet forest"
+            >
+
+            <div class="overlay"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow">INTERACTIVE DOCUMENTARY</p>
+
+                <h1>EMBER</h1>
+
+                <h2>The Last Forest</h2>
+
+                <p class="intro">
+                    A fictional story of wildfire, survival
+                    and the fragile relationship between
+                    humanity and nature.
+                </p>
+
+                <p class="credits">A Multimedia Story · 2026</p>
+
+                <a href="#story" class="scroll-button">
+                    Scroll to explore ↓
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 02: SCROLLING STORY -->
+
+        <section id="story" class="story-section">
+
+            <div class="story-heading">
+                <p class="eyebrow">CHAPTER 01</p>
+                <h2>Before the Fire</h2>
+                <p>Life in the remote village of Ashwood.</p>
+            </div>
+
+            <div class="story-layout">
+
+                <div class="sticky-visual">
+
+                    <img class="story-image active"
+                        src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1400&q=85"
+                        alt="Dense green forest">
+
+                    <img class="story-image"
+                        src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1400&q=85"
+                        alt="Sunlight falling through trees">
+
+                    <img class="story-image"
+                        src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=85"
+                        alt="A hazy landscape at sunrise">
+
+                    <img class="story-image"
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85"
+                        alt="A remote landscape">
+
+                    <div class="image-caption">
+                        ASHWOOD FOREST
+                    </div>
+
+                </div>
+
+                <div class="story-steps">
+
+                    <article class="step" data-step="0">
+                        <p class="eyebrow">01 / 04</p>
+                        <h3>A place of silence</h3>
+                        <p>
+                            Deep within the forest stood Ashwood,
+                            a small community surrounded by
+                            ancient trees and mountain roads.
+                        </p>
+                    </article>
+
+                    <article class="step" data-step="1">
+                        <p class="eyebrow">02 / 04</p>
+                        <h3>The long summer</h3>
+                        <p>
+                            Weeks passed without rain.
+                            The soil dried, and the forest
+                            slowly lost its familiar green.
+                        </p>
+                    </article>
+
+                    <article class="step" data-step="2">
+                        <p class="eyebrow">03 / 04</p>
+                        <h3>A strange horizon</h3>
+                        <p>
+                            One morning, a thin layer of smoke
+                            appeared above the distant hills.
+                            The villagers watched in silence.
+                        </p>
+                    </article>
+
+                    <article class="step" data-step="3">
+                        <p class="eyebrow">04 / 04</p>
+                        <h3>The warning</h3>
+                        <p>
+                            The first emergency message arrived.
+                            The community had to leave
+                            before the road became inaccessible.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SCENE 03: CINEMATIC SEQUENCE -->
+
+        <section class="cinematic">
+
+            <img class="cinema-image"
+                src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=2200&q=85"
+                alt="Forest before the fire">
+
+            <div class="smoke-layer"></div>
+
+            <img class="cinema-fire"
+                src="https://images.unsplash.com/photo-1475738198235-4b30fc083a5b?auto=format&fit=crop&w=2200&q=85"
+                alt="Fire and rising smoke">
+
+            <div class="cinema-text">
+                <p class="eyebrow">CHAPTER 02</p>
+                <h2>When the sky turned orange.</h2>
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 04: TIMELINE -->
+
+        <section class="timeline-section" id="timeline">
+
+            <div class="timeline-heading">
+                <p class="eyebrow">CHAPTER 03</p>
+                <h2>The Hours That Changed Everything</h2>
+            </div>
+
+            <div class="timeline-window">
+
+                <div class="timeline-track">
+
+                    <article class="timeline-card">
+                        <span>08:00</span>
+                        <h3>First smoke</h3>
+                        <p>Smoke is reported above the northern ridge.</p>
+                    </article>
+
+                    <article class="timeline-card">
+                        <span>10:30</span>
+                        <h3>Fire spreads</h3>
+                        <p>Strong winds push the fire toward Ashwood.</p>
+                    </article>
+
+                    <article class="timeline-card">
+                        <span>12:15</span>
+                        <h3>Emergency alert</h3>
+                        <p>Residents receive an evacuation warning.</p>
+                    </article>
+
+                    <article class="timeline-card">
+                        <span>14:40</span>
+                        <h3>The evacuation</h3>
+                        <p>Families leave the village for the valley.</p>
+                    </article>
+
+                    <article class="timeline-card">
+                        <span>19:00</span>
+                        <h3>After the flames</h3>
+                        <p>The fire moves beyond the village boundary.</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-progress">
+                <div id="timeline-fill"></div>
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 05: VIDEO / IMAGE EXPERIENCE -->
+
+        <section class="video-scene">
+
+            <video
+                id="forest-video"
+                autoplay
+                muted
+                playsinline
+                loop
+                preload="metadata"
+                poster="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2200&q=85"
+            >
+                <source
+                    src="https://videos.pexels.com/video-files/856787/856787-hd_1920_1080_30fps.mp4"
+                    type="video/mp4"
+                >
+            </video>
+
+            <div class="overlay"></div>
+
+            <div class="video-text">
+                <p class="eyebrow">CHAPTER 04</p>
+                <h2>The road to safety</h2>
+                <p>
+                    The journey out of Ashwood became
+                    a race against the changing landscape.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 06: INTERACTIVE MAP -->
+
+        <section class="map-section" id="map">
+
+            <div class="section-heading">
+                <p class="eyebrow">CHAPTER 05</p>
+                <h2>Explore Ashwood</h2>
+                <p>Select a marker to discover the locations.</p>
+            </div>
+
+            <div class="map-layout">
+
+                <svg class="map-svg"
+                     viewBox="0 0 800 550"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <rect width="800" height="550" fill="#25352c"/>
+
+                    <path
+                        d="M0 100 Q180 0 300 110 T600 70
+                           L800 0 L800 550 L0 550 Z"
+                        fill="#354b38"
+                    />
+
+                    <path
+                        d="M50 400 Q180 320 290 340
+                           T510 230 T800 150"
+                        fill="none"
+                        stroke="#c4bba2"
+                        stroke-width="12"
+                    />
+
+                    <path
+                        d="M150 550 Q280 430 290 340
+                           T350 120"
+                        fill="none"
+                        stroke="#c4bba2"
+                        stroke-width="7"
+                    />
+
+                    <path
+                        class="fire-perimeter"
+                        d="M140 130 Q250 40 380 100
+                           Q520 160 470 270
+                           Q390 350 260 270
+                           Q130 250 140 130 Z"
+                        fill="rgba(243,107,66,0.25)"
+                        stroke="#f36b42"
+                        stroke-width="4"
+                        stroke-dasharray="12 8"
+                    />
+
+                    <path
+                        class="evacuation-route"
+                        d="M290 340 Q410 320 510 230
+                           T760 160"
+                        fill="none"
+                        stroke="#f3dc87"
+                        stroke-width="5"
+                        stroke-dasharray="10 8"
+                    />
+
+                    <g class="map-marker"
+                       data-location="village"
+                       tabindex="0"
+                       role="button"
+                       aria-label="Ashwood village">
+                        <circle cx="290" cy="340" r="15"/>
+                        <text x="312" y="345">Ashwood</text>
+                    </g>
+
+                    <g class="map-marker"
+                       data-location="ridge"
+                       tabindex="0"
+                       role="button"
+                       aria-label="Northern ridge">
+                        <circle cx="350" cy="120" r="15"/>
+                        <text x="372" y="125">Northern Ridge</text>
+                    </g>
+
+                    <g class="map-marker"
+                       data-location="shelter"
+                       tabindex="0"
+                       role="button"
+                       aria-label="Valley shelter">
+                        <circle cx="680" cy="180" r="15"/>
+                        <text x="590" y="150">Shelter</text>
+                    </g>
+
+                </svg>
+
+                <div class="map-info">
+
+                    <img id="location-image"
+                        src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80"
+                        alt="Ashwood forest">
+
+                    <h3 id="location-title">Ashwood Village</h3>
+
+                    <p id="location-description">
+                        A small fictional community surrounded
+                        by dense forest and mountain roads.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SCENE 07: BEFORE AND AFTER -->
+
+        <section class="comparison-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">CHAPTER 06</p>
+                <h2>Before and After</h2>
+                <p>Drag the slider to compare the landscapes.</p>
+            </div>
+
+            <div class="comparison">
+
+                <img class="after-image"
+                    src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1600&q=85"
+                    alt="Illustrative landscape after the disaster">
+
+                <div class="before-layer">
+
+                    <img class="before-image"
+                        src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=85"
+                        alt="Green forest before the disaster">
+
+                </div>
+
+                <span class="before-label">BEFORE</span>
+                <span class="after-label">AFTER</span>
+
+                <div class="divider"></div>
+
+                <input
+                    type="range"
+                    id="compare-slider"
+                    min="0"
+                    max="100"
+                    value="50"
+                    aria-label="Compare before and after images"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- SCENE 08: AFTERMATH -->
+
+        <section class="aftermath" id="aftermath">
+
+            <div class="aftermath-image">
+                <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85"
+                    alt="A quiet landscape after the disaster"
+                >
+            </div>
+
+            <div class="aftermath-content">
+
+                <p class="eyebrow">CHAPTER 07</p>
+
+                <h2>What remained</h2>
+
+                <p>
+                    The fire left behind a changed landscape.
+                    But the story of Ashwood did not end
+                    with the flames.
+                </p>
+
+                <div class="photo-grid">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80"
+                        alt="Forest trees in sunlight"
+                    >
+
+                    <img
+                        src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=900&q=80"
+                        alt="Sunlight returning to the forest"
+                    >
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SCENE 09: CONCLUSION -->
+
+        <section class="conclusion">
+
+            <img
+                src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=2200&q=85"
+                alt="A forest illuminated by sunlight"
+            >
+
+            <div class="overlay"></div>
+
+            <div class="conclusion-content">
+
+                <p class="eyebrow">EPILOGUE</p>
+
+                <h2>Life begins again.</h2>
+
+                <p>
+                    In the quiet months that followed,
+                    new growth appeared. The forest was
+                    different, but it was still alive.
+                </p>
+
+                <a href="#home" class="scroll-button">
+                    Back to top ↑
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>EMBER.</h3>
+        <p>Interactive Multimedia Documentary</p>
+        <p>Fictional story · 2026</p>
+        <p>Photography: Unsplash and Pexels</p>
+    </footer>
+
+    <!-- GSAP LIBRARIES -->
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
